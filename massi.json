@@ -683,118 +683,118 @@
           "week": 1,
           "setsReps": "4x8-10",
           "recupero": "2-2:30 min",
-          "weight": "+/-20Kg",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "20 kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata"
         },
         {
           "week": 2,
           "setsReps": "4x8-10",
           "recupero": "2-2:30 min",
-          "weight": "+/-20Kg",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "20 kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata"
         },
         {
           "week": 3,
           "setsReps": "4x8-10",
           "recupero": "2-2:30 min",
-          "weight": "+/-20Kg",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "20 kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata"
         },
         {
           "week": 4,
           "setsReps": "4x8-10",
           "recupero": "2-2:30 min",
-          "weight": "+/-20Kg",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "20 kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata"
         },
         {
           "week": 5,
           "setsReps": "4x8-10",
           "recupero": "2-2:30 min",
-          "weight": "+/-20Kg",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "20 kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata"
         },
         {
           "week": 6,
           "setsReps": "4x8-10",
           "recupero": "2-2:30 min",
-          "weight": "+/-20Kg",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "20 kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata"
         },
         {
           "week": 7,
           "setsReps": "4x8-10",
           "recupero": "2-2:30 min",
-          "weight": "+/-20Kg",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "20 kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata"
         },
         {
           "week": 8,
           "setsReps": "4x8-10",
           "recupero": "2-2:30 min",
-          "weight": "+/-20Kg",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "20 kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata"
         }
       ]
     },
     {
-      "exercise": "Croci a 45° con manubrio",
+      "exercise": "Chest Press",
       "log": [
         {
           "week": 1,
-          "setsReps": "3x12",
+          "setsReps": "3x10-12",
           "recupero": "1:30 min",
-          "weight": "15rm",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "+/-30kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata in 3 sec"
         },
         {
           "week": 2,
-          "setsReps": "3x12",
+          "setsReps": "3x10-12",
           "recupero": "1:30 min",
-          "weight": "15rm",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "+/-30kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata in 3 sec"
         },
         {
           "week": 3,
-          "setsReps": "3x12",
+          "setsReps": "3x10-12",
           "recupero": "1:30 min",
-          "weight": "15rm",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "+/-30kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata in 3 sec"
         },
         {
           "week": 4,
-          "setsReps": "3x12",
+          "setsReps": "3x10-12",
           "recupero": "1:30 min",
-          "weight": "15rm",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "+/-30kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata in 3 sec"
         },
         {
           "week": 5,
-          "setsReps": "3x12",
+          "setsReps": "3x10-12",
           "recupero": "1:30 min",
-          "weight": "15rm",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "+/-30kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata in 3 sec"
         },
         {
           "week": 6,
-          "setsReps": "3x12",
+          "setsReps": "3x10-12",
           "recupero": "1:30 min",
-          "weight": "15rm",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "+/-30kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata in 3 sec"
         },
         {
           "week": 7,
-          "setsReps": "3x12",
+          "setsReps": "3x10-12",
           "recupero": "1:30 min",
-          "weight": "15rm",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "+/-30kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata in 3 sec"
         },
         {
           "week": 8,
-          "setsReps": "3x12",
+          "setsReps": "3x10-12",
           "recupero": "1:30 min",
-          "weight": "15rm",
-          "note": "Gomiti sotto i polsi, petto alto e discesa controllata"
+          "weight": "+/-30kg",
+          "note": "Gomiti sotto i polsi, petto sempre alto e discesa controllata in 3 sec"
         }
       ]
     },
@@ -804,57 +804,57 @@
         {
           "week": 1,
           "setsReps": "3x12-15",
-          "recupero": "1-1:30 min",
-          "weight": "30kg",
+          "recupero": "1:30 min",
+          "weight": "?",
           "note": "Mani aperte discesa controllata e squeez finale"
         },
         {
           "week": 2,
           "setsReps": "3x12-15",
-          "recupero": "1-1:30 min",
-          "weight": "30kg",
+          "recupero": "1:30 min",
+          "weight": "?",
           "note": "Mani aperte discesa controllata e squeez finale"
         },
         {
           "week": 3,
           "setsReps": "3x12-15",
-          "recupero": "1-1:30 min",
-          "weight": "30kg",
+          "recupero": "1:30 min",
+          "weight": "?",
           "note": "Mani aperte discesa controllata e squeez finale"
         },
         {
           "week": 4,
           "setsReps": "3x12-15",
-          "recupero": "1-1:30 min",
-          "weight": "30kg",
+          "recupero": "1:30 min",
+          "weight": "?",
           "note": "Mani aperte discesa controllata e squeez finale"
         },
         {
           "week": 5,
           "setsReps": "3x12-15",
-          "recupero": "1-1:30 min",
-          "weight": "30kg",
+          "recupero": "1:30 min",
+          "weight": "?",
           "note": "Mani aperte discesa controllata e squeez finale"
         },
         {
           "week": 6,
           "setsReps": "3x12-15",
-          "recupero": "1-1:30 min",
-          "weight": "30kg",
+          "recupero": "1:30 min",
+          "weight": "?",
           "note": "Mani aperte discesa controllata e squeez finale"
         },
         {
           "week": 7,
           "setsReps": "3x12-15",
-          "recupero": "1-1:30 min",
-          "weight": "30kg",
+          "recupero": "1:30 min",
+          "weight": "?",
           "note": "Mani aperte discesa controllata e squeez finale"
         },
         {
           "week": 8,
           "setsReps": "3x12-15",
-          "recupero": "1-1:30 min",
-          "weight": "30kg",
+          "recupero": "1:30 min",
+          "weight": "?",
           "note": "Mani aperte discesa controllata e squeez finale"
         }
       ]
@@ -866,56 +866,56 @@
           "week": 1,
           "setsReps": "3x12",
           "recupero": "1 min",
-          "weight": "35kg",
+          "weight": "34,3 kg",
           "note": "Gomiti leggermente flessi"
         },
         {
           "week": 2,
           "setsReps": "3x12",
           "recupero": "1 min",
-          "weight": "35kg",
+          "weight": "34,3 kg",
           "note": "Gomiti leggermente flessi"
         },
         {
           "week": 3,
           "setsReps": "3x12",
           "recupero": "1 min",
-          "weight": "35kg",
+          "weight": "34,3 kg",
           "note": "Gomiti leggermente flessi"
         },
         {
           "week": 4,
           "setsReps": "3x12",
           "recupero": "1 min",
-          "weight": "35kg",
+          "weight": "34,3 kg",
           "note": "Gomiti leggermente flessi"
         },
         {
           "week": 5,
           "setsReps": "3x12",
           "recupero": "1 min",
-          "weight": "35kg",
+          "weight": "34,3 kg",
           "note": "Gomiti leggermente flessi"
         },
         {
           "week": 6,
           "setsReps": "3x12",
           "recupero": "1 min",
-          "weight": "35kg",
+          "weight": "34,3 kg",
           "note": "Gomiti leggermente flessi"
         },
         {
           "week": 7,
           "setsReps": "3x12",
           "recupero": "1 min",
-          "weight": "35kg",
+          "weight": "34,3 kg",
           "note": "Gomiti leggermente flessi"
         },
         {
           "week": 8,
           "setsReps": "3x12",
           "recupero": "1 min",
-          "weight": "35kg",
+          "weight": "34,3 kg",
           "note": "Gomiti leggermente flessi"
         }
       ]
@@ -927,56 +927,56 @@
           "week": 1,
           "setsReps": "2x15",
           "recupero": "1 min",
-          "weight": "+/-40Kg",
+          "weight": "+/-30 kg",
           "note": ""
         },
         {
           "week": 2,
           "setsReps": "2x15",
           "recupero": "1 min",
-          "weight": "+/-40Kg",
+          "weight": "+/-30 kg",
           "note": ""
         },
         {
           "week": 3,
           "setsReps": "2x15",
           "recupero": "1 min",
-          "weight": "+/-40Kg",
+          "weight": "+/-30 kg",
           "note": ""
         },
         {
           "week": 4,
           "setsReps": "2x15",
           "recupero": "1 min",
-          "weight": "+/-40Kg",
+          "weight": "+/-30 kg",
           "note": ""
         },
         {
           "week": 5,
           "setsReps": "2x15",
           "recupero": "1 min",
-          "weight": "+/-40Kg",
+          "weight": "+/-30 kg",
           "note": ""
         },
         {
           "week": 6,
           "setsReps": "2x15",
           "recupero": "1 min",
-          "weight": "+/-40Kg",
+          "weight": "+/-30 kg",
           "note": ""
         },
         {
           "week": 7,
           "setsReps": "2x15",
           "recupero": "1 min",
-          "weight": "+/-40Kg",
+          "weight": "+/-30 kg",
           "note": ""
         },
         {
           "week": 8,
           "setsReps": "2x15",
           "recupero": "1 min",
-          "weight": "+/-40Kg",
+          "weight": "+/-30 kg",
           "note": ""
         }
       ]
@@ -988,56 +988,56 @@
           "week": 1,
           "setsReps": "3x15",
           "recupero": "1 min",
-          "weight": "+/-10Kg",
+          "weight": "23kg",
           "note": ""
         },
         {
           "week": 2,
           "setsReps": "3x15",
           "recupero": "1 min",
-          "weight": "+/-10Kg",
+          "weight": "23kg",
           "note": ""
         },
         {
           "week": 3,
           "setsReps": "3x15",
           "recupero": "1 min",
-          "weight": "+/-10Kg",
+          "weight": "23kg",
           "note": ""
         },
         {
           "week": 4,
           "setsReps": "3x15",
           "recupero": "1 min",
-          "weight": "+/-10Kg",
+          "weight": "23kg",
           "note": ""
         },
         {
           "week": 5,
           "setsReps": "3x15",
           "recupero": "1 min",
-          "weight": "+/-10Kg",
+          "weight": "23kg",
           "note": ""
         },
         {
           "week": 6,
           "setsReps": "3x15",
           "recupero": "1 min",
-          "weight": "+/-10Kg",
+          "weight": "23kg",
           "note": ""
         },
         {
           "week": 7,
           "setsReps": "3x15",
           "recupero": "1 min",
-          "weight": "+/-10Kg",
+          "weight": "23kg",
           "note": ""
         },
         {
           "week": 8,
           "setsReps": "3x15",
           "recupero": "1 min",
-          "weight": "+/-10Kg",
+          "weight": "23kg",
           "note": ""
         }
       ]
